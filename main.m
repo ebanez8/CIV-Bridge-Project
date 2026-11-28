@@ -191,7 +191,7 @@ for bf = b_flange
                                 continue;
                             end
 
-                            % Material area, including a reserve (can be tinkered) for other pieces
+                            % Material area, including a reserve for other pieces
                             [A_used,~] = FindMaterialArea(x,mhw,bf,bw,tf,tw,t,L_physical,A_extra);
                             % Additional material used for both glue tabs
                             A_used = A_used + 2*bg*L_physical*tg/t;

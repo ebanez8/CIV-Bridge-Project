@@ -29,7 +29,7 @@ BMDi = [BMDiL;BMDiR];
 
 t = 1.27;
 
-bf = 115;
+bf = 110;
 bw = 90;
 H = 100;
 
@@ -39,18 +39,18 @@ tw = t;
 bg = 5;
 tg = t;
 
-b_glue = 2*(bg+tw);
+b_glue = 2*(bg);
 
-a = 150;
+a = 160;
 
-angle = 0;
+angle = 5;
 drph = 200;
 
 % Create the geometry
 
 dist = min(x,L-x);
 
-mhw = H-tf + max(0,(dist-drph)*tand(angle));
+mhw = H - tf + max(0,(dist-drph)*tand(angle));
 
 % Analyze
 
@@ -94,3 +94,4 @@ fprintf('Material utilization: %.2f%%\n',...
 if A_remaining < 0
     warning('Insufficient matboard!');
 end
+

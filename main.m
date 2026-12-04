@@ -108,8 +108,9 @@ a0 = 400; % Diaphragm spacing
 % Design 0 has a constant depth throughout the bridge
 mhw0 = hw0*ones(size(x));
 
-% Total width of the glued interface
-b_glue0 = 2*(bg0+tw0);
+% Total width of the glued interface: we didn't consider the thickness of
+% 1.27 to get a conservative estimate
+b_glue0 = 2*bg0;
 
 % Analyze Design 0 under a moving 400 N train
 AnalyzeDesign(x,bf0,bw0,mhw0,tf0,tw0,bg0,tg0,...

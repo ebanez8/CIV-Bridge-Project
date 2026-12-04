@@ -113,4 +113,26 @@ ylabel('Bending Moment (N.mm)');
 set(gca,'YDir','reverse');
 set(gca,'XAxisLocation','top');
 
+figure;
+hold on; grid on;
+
+% Shear force - left axis
+yyaxis left;
+
+plot(x,SFE,'b','LineWidth',1.5);
+
+ylabel('Shear Force (N)');
+
+% Bending moment - right axis
+yyaxis right;
+
+plot(x,BME,'r','LineWidth',1.5);
+
+ylabel('Bending Moment (N.mm)');
+set(gca,'YDir','reverse');
+
+xlabel('x (mm)');
+title('Combined SFD and BMD');
+
 end
+

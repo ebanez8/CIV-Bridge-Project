@@ -65,7 +65,7 @@ for i = 1:n_train % Populating the matrix row-by-row
     for k = 1:n_axles
         if P_loc(k) >= 0 && P_loc(k) <= L % if axle is physically on the bridge
             id = round((P_loc(k)/ds)) + 1; % setting index to its value
-            w(id) = w(id) - P_train_copy(k) % ensures that loads are negative
+            w(id) = w(id) - P_train_copy(k); % ensures that loads are negative
         end
     end
 

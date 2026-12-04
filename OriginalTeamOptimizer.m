@@ -98,7 +98,7 @@ S_tens = 30;
 S_comp = 6;
 T_max = 4;
 T_gmax = 2;
-a = 400; % Diaphragm spacing
+a = 160; % Diaphragm spacing
 
 angles = deg2rad(5:10:45);
 dist = min(x,L-x);
